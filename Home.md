@@ -12,10 +12,12 @@ This program currently has the following features:
 * Shell program 
 
 ## Future plans
-* Training evaluation
+* Training evaluation (accuracy and f1 measure )
 * Performance monitor
 * Multi threaded ANNs
+* Improved file reading
 * Data Normalization and additional data preprocessing features
+* Improved Neuron weight initialization
 * Activation function customization
 * Port to OpenCL?
 
@@ -32,5 +34,8 @@ These are the building blocks to the ANNs. They simply hold a vector of weights 
 ### ANN
 This is the meat of program. An instance of an ANN is a network which should be created to fit the input/output requirements of your dataset. Currently, the ANN only works on doubles and its outputs are only between the range 0 and 1. Input data can be sent as vectors of doubles, but it is advised you wrap the data in an Instance type.
 ### Instances
-Instances are simply wrappers to input data for the ANN. They can be for testing, training, or general use. Ideally, input data should be formatted to instances since they will allow for the easy display of feature and output class names with little overhead or manual coding. 
+Instances are simply wrappers to input data for the ANN. They can be for testing, training, or general use. Ideally, input data should be formatted to instances since they will allow for the easy display of feature and output class names with little overhead or manual coding.
+# Other notes
+This is an open project and I encourage others to build upon it. Although if you wish to commercialize it please ask for permission. If you would like to become a contributor or have comments/questions, shoot me an email at urs.evora@gmail.com .  
+ 
 
