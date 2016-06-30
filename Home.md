@@ -13,6 +13,7 @@ This program currently has the following features:
 
 ## Future plans
 * Training evaluation (accuracy and f1 measure )
+* Save networks
 * Performance monitor
 * Multi threaded ANNs
 * Improved file reading
